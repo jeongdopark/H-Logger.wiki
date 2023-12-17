@@ -6,10 +6,14 @@
 
 ## Viewport 크기에 따라 다른 컴포넌트
 
-<img width="500" alt="스크린샷 2023-12-17 오후 11 57 18" src="https://github.com/jeongdopark/H-Logger/assets/72500346/11b6b4d1-98af-4635-b6be-6be52a9a1ad5">
+|<img width="400" height="300" src="https://github.com/jeongdopark/H-Logger/assets/72500346/11b6b4d1-98af-4635-b6be-6be52a9a1ad5"/>>|<img height="300" src="https://github.com/jeongdopark/H-Logger/assets/72500346/26af81dc-1ca0-4218-8273-bdd0dc8bf246"/>|
+|------------------|----------------------|
+|웹                 |        모바일         |
+
+<br/>
 
 
-<img width="500" alt="스크린샷 2023-12-18 오전 12 04 12" src="https://github.com/jeongdopark/H-Logger/assets/72500346/fc83ff0d-c79f-4be5-aed0-dc4a0705a6c6">
+
 
 **Viewport 크기에 따라 다른 컴포넌트가 필요**했고, 즉 React 조건부 렌더링 처리가 필요했습니다. <br/>
 Window객체 내 Viewport 정보를 활용하여 현재 화면의 크기 상태를 추적하기 위해 `isMobile` 상태 값을 추가했습니다.
