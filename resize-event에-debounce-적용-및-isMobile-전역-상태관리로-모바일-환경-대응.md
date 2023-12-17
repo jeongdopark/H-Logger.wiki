@@ -4,7 +4,7 @@
 하지만 CSS Media Query만으로 반응형을 구현했을 때 문제를 마주했습니다. 
 <br/><br/>
 
-## Viewport 크기에 따라 다른 컴포넌트
+## **🚨문제 : Viewport 크기에 따라 다른 컴포넌트**
 
 |<img width="400" height="300" src="https://github.com/jeongdopark/H-Logger/assets/72500346/11b6b4d1-98af-4635-b6be-6be52a9a1ad5"/>>|<img height="300" src="https://github.com/jeongdopark/H-Logger/assets/72500346/26af81dc-1ca0-4218-8273-bdd0dc8bf246"/>|
 |------------------|----------------------|
